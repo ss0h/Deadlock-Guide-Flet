@@ -1,0 +1,2378 @@
+[
+  {
+    "name": "Abrams",
+    "ru": "Абрамс",
+    "aliases": "",
+    "role": "Танк, мили",
+    "tip": "Лезь первым, только не в пятерых в одиночку. Прижми кого-нибудь к стене и восстанови здоровье первой кнопкой.",
+    "portrait": "assets/portraits/abrams.webp",
+    "skills": [
+      {
+        "name": "Siphon Life",
+        "ru": "Переливание жизни",
+        "description": "Высасывает здоровье из ближайших врагов.",
+        "icon": "assets/abilities/abrams_1.webp"
+      },
+      {
+        "name": "Shoulder Charge",
+        "ru": "Плечом вперёд",
+        "description": "Тащит за собой врага. Если тот врезается в стену, получает стан.",
+        "icon": "assets/abilities/abrams_2.webp"
+      },
+      {
+        "name": "Infernal Resilience",
+        "ru": "Адская устойчивость",
+        "description": "Постепенно восстанавливает часть здоровья, потерянного от урона.",
+        "icon": "assets/abilities/abrams_3.webp"
+      },
+      {
+        "name": "Seismic Impact",
+        "ru": "Сейсмический удар",
+        "description": "Прыгает в толпу, при приземлении наносит урон и оглушает.",
+        "icon": "assets/abilities/abrams_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "26002154",
+        "reason": "проще попасть тяжёлым ударом"
+      },
+      {
+        "itemId": "1252627263",
+        "reason": "отхил за мили и замедление"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2603935618",
+        "reason": "режет отхил"
+      },
+      {
+        "itemId": "4204808176",
+        "reason": "наказывает за предсказуемые тяжёлые удары"
+      }
+    ]
+  },
+  {
+    "name": "Apollo",
+    "ru": "Аполлон",
+    "aliases": "Аполло",
+    "role": "Дуэлянт",
+    "tip": "Не трать выпады наобум. Парируй вражеский скилл, затем сближайся ответным рывком.",
+    "portrait": "assets/portraits/apollo.webp",
+    "skills": [
+      {
+        "name": "Disengaging Sigil",
+        "ru": "Высвобождающий сигил",
+        "description": "Взрывает сигил и отпрыгивает назад, замедляя врагов.",
+        "icon": "assets/abilities/apollo_1.webp"
+      },
+      {
+        "name": "Riposte",
+        "ru": "Рипост",
+        "description": "Парирует урон от умений и мили, открывает ответный рывок.",
+        "icon": "assets/abilities/apollo_2.webp"
+      },
+      {
+        "name": "Flawless Advance",
+        "ru": "Безупречное наступление",
+        "description": "Серия выпадов. Урон зависит от того, когда отпустишь кнопку.",
+        "icon": "assets/abilities/apollo_3.webp"
+      },
+      {
+        "name": "Itani Lo Sahn",
+        "ru": "Itani Lo Sahn",
+        "description": "Дальний разрез не даёт целям действовать и лечиться, потом наносит урон.",
+        "icon": "assets/abilities/apollo_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "968099481",
+        "reason": "усиливает умения"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "чаще доступны выпады"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1813726886",
+        "reason": "мешает мобильности"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "даёт запас против прокаста"
+      }
+    ]
+  },
+  {
+    "name": "Baba",
+    "ru": "Буся",
+    "aliases": "Баба Бабка",
+    "role": "Контроль, маг",
+    "tip": "Следи, какой чай сейчас варится. Нить хороша в узких проходах, а птицами удобно ловить толпу.",
+    "portrait": "assets/portraits/baba.webp",
+    "skills": [
+      {
+        "name": "Threadsap",
+        "ru": "Истощающая нить",
+        "description": "Нить следует за прицелом, взрывается и ворует спиритическую силу.",
+        "icon": "assets/abilities/baba_1.webp"
+      },
+      {
+        "name": "Granny Long Legs",
+        "ru": "Длинноногая бабуся",
+        "description": "Скамейка на ножках ускоряет Бабу и позволяет пинать врагов.",
+        "icon": "assets/abilities/baba_2.webp"
+      },
+      {
+        "name": "Baba's Brew",
+        "ru": "Бусин отвар",
+        "description": "Кидает чай с одним из эффектов: ожог, сайленс или барьер.",
+        "icon": "assets/abilities/baba_3.webp"
+      },
+      {
+        "name": "Feed The Birds",
+        "ru": "Птичий корм",
+        "description": "Замедляет хлебом, затем птицы превращают врагов в голубей.",
+        "icon": "assets/abilities/baba_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3261353684",
+        "reason": "чай и нить быстрее откатываются"
+      },
+      {
+        "itemId": "1193964439",
+        "reason": "увеличивает радиус умений"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1047818222",
+        "reason": "меньше времени под контролем"
+      },
+      {
+        "itemId": "2163598980",
+        "reason": "защищает от спирит-урона"
+      }
+    ]
+  },
+  {
+    "name": "Bebop",
+    "ru": "Бибоп",
+    "aliases": "",
+    "role": "Инициатор",
+    "tip": "Поймай врага хуком, повесь бомбу и подбрось его туда, где уже ждут тиммейты.",
+    "portrait": "assets/portraits/bebop.webp",
+    "skills": [
+      {
+        "name": "Exploding Uppercut",
+        "ru": "Взрывной апперкот",
+        "description": "Подбрасывает цель, при падении страдают и стоящие рядом враги.",
+        "icon": "assets/abilities/bebop_1.webp"
+      },
+      {
+        "name": "Sticky Bomb",
+        "ru": "Бомба-липучка",
+        "description": "Липучка взрывается с задержкой и копит постоянный бонус урона.",
+        "icon": "assets/abilities/bebop_2.webp"
+      },
+      {
+        "name": "Grapple Arm",
+        "ru": "Рука-захват",
+        "description": "Притягивает первого, кого зацепит. Можно спасать союзников.",
+        "icon": "assets/abilities/bebop_3.webp"
+      },
+      {
+        "name": "Hyper Beam",
+        "ru": "Гиперлуч",
+        "description": "Поливает врагов мощным лучом, замедляя их.",
+        "icon": "assets/abilities/bebop_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "1998374645",
+        "reason": "добавляет урон бомбе"
+      },
+      {
+        "itemId": "1193964439",
+        "reason": "увеличивает дальность хука"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "3731635960",
+        "reason": "снимает липучку, когда доступна очистка"
+      },
+      {
+        "itemId": "1254091416",
+        "reason": "прерывает луч"
+      }
+    ]
+  },
+  {
+    "name": "Billy",
+    "ru": "Билли",
+    "aliases": "",
+    "role": "Мили, контроль",
+    "tip": "Билли любит драку вплотную. Подтяни врагов битой и не отпускай их, пока команда не подойдёт.",
+    "portrait": "assets/portraits/billy.webp",
+    "skills": [
+      {
+        "name": "Bashdown",
+        "ru": "Разгром",
+        "description": "Удар битой стягивает и подбрасывает ближайших врагов.",
+        "icon": "assets/abilities/billy_1.webp"
+      },
+      {
+        "name": "Rising Ram",
+        "ru": "Рогатый таран",
+        "description": "Таран подкидывает цель и самого Билли.",
+        "icon": "assets/abilities/billy_2.webp"
+      },
+      {
+        "name": "Blasted",
+        "ru": "В стельку",
+        "description": "Удары в ближнем бою пополняют магазин и ослабляют цель.",
+        "icon": "assets/abilities/billy_3.webp"
+      },
+      {
+        "name": "Chain Gang",
+        "ru": "Цепная банда",
+        "description": "Связывает врагов цепями, ограничивает движение и тянет к себе.",
+        "icon": "assets/abilities/billy_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "26002154",
+        "reason": "сильнее панчи"
+      },
+      {
+        "itemId": "1252627263",
+        "reason": "помогает пережить драку"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "4204808176",
+        "reason": "против мили"
+      },
+      {
+        "itemId": "3270001687",
+        "reason": "помогает выйти из опасной зоны до цепей"
+      }
+    ]
+  },
+  {
+    "name": "Calico",
+    "ru": "Калико",
+    "aliases": "",
+    "role": "Ассасин",
+    "tip": "Заходи с фланга, бей и уходи в тени. Если не убил быстро, не застревай в драке.",
+    "portrait": "assets/portraits/calico.webp",
+    "skills": [
+      {
+        "name": "Gloom Bombs",
+        "ru": "Бомбы мрака",
+        "description": "Разбрасывает несколько бомб с задержкой взрыва.",
+        "icon": "assets/abilities/calico_1.webp"
+      },
+      {
+        "name": "Leaping Slash",
+        "ru": "Рассекающий рывок",
+        "description": "Рывок с рассечением. Попадание по герою лечит Калико.",
+        "icon": "assets/abilities/calico_2.webp"
+      },
+      {
+        "name": "Ava",
+        "ru": "Ава",
+        "description": "Переключается на Аву, ускоряется и пропадает с миникарты.",
+        "icon": "assets/abilities/calico_3.webp"
+      },
+      {
+        "name": "Return to Shadows",
+        "ru": "Возвращение в тени",
+        "description": "Уходит в тени, наносит урон при входе и выходе.",
+        "icon": "assets/abilities/calico_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "465043967",
+        "reason": "усиливает мили"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "меньше ждать нового захода"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1813726886",
+        "reason": "ограничивает рывки"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "помогает пережить резкий урон"
+      }
+    ]
+  },
+  {
+    "name": "Celeste",
+    "ru": "Селеста",
+    "aliases": "Селест",
+    "role": "Маг, контроль",
+    "tip": "Лови нескольких врагов вспышкой, а призму ставь перед ответным уроном.",
+    "portrait": "assets/portraits/celeste.webp",
+    "skills": [
+      {
+        "name": "Light Eater",
+        "ru": "Дыхание светом",
+        "description": "После вспышки лечится от спиритического урона по задетым врагам.",
+        "icon": "assets/abilities/celeste_1.webp"
+      },
+      {
+        "name": "Dazzling Trick",
+        "ru": "Ослепительный трюк",
+        "description": "Призма защищает Селесту. Когда ломается, наносит урон и накладывает сайленс рядом.",
+        "icon": "assets/abilities/celeste_2.webp"
+      },
+      {
+        "name": "Radiant Daggers",
+        "ru": "Лучезарные кинжалы",
+        "description": "Луч взрывается с задержкой, а попадания дают новые заряды.",
+        "icon": "assets/abilities/celeste_3.webp"
+      },
+      {
+        "name": "Shining Wonder",
+        "ru": "Сияющее чудо",
+        "description": "Шар света замедляет и отскакивает от врагов.",
+        "icon": "assets/abilities/celeste_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "754480263",
+        "reason": "расширяет выбранный скилл"
+      },
+      {
+        "itemId": "7409189",
+        "reason": "усиливает световые атаки"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2603935618",
+        "reason": "снижает отхил"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "защищает от взрывов"
+      }
+    ]
+  },
+  {
+    "name": "Deadman Danny",
+    "ru": "Дохлый Дэнни",
+    "aliases": "Дэдмэн Дэнни Дедман Денни",
+    "role": "Мобильный стрелок",
+    "tip": "Держи высоту, но следи за перегревом ранца. Не хватай цель ультом без плана приземления.",
+    "portrait": "assets/portraits/deadman_danny.webp",
+    "skills": [
+      {
+        "name": "Strix Salvo",
+        "ru": "Стригийский залп",
+        "description": "Залп в землю взрывается при встрече с врагом или по таймеру.",
+        "icon": "assets/abilities/deadman_danny_1.webp"
+      },
+      {
+        "name": "Chimera Mk1",
+        "ru": "Химера М1",
+        "description": "Реактивный ранец даёт полёт, перегрев приводит к пикированию.",
+        "icon": "assets/abilities/deadman_danny_2.webp"
+      },
+      {
+        "name": "Jettison Fuel",
+        "ru": "Сброс топлива",
+        "description": "Струя топлива снижает пулевую защиту, а потом взрывается.",
+        "icon": "assets/abilities/deadman_danny_3.webp"
+      },
+      {
+        "name": "Close The Deal",
+        "ru": "Закрыть сделку",
+        "description": "Хватает одного врага и вместе с ним ныряет вниз.",
+        "icon": "assets/abilities/deadman_danny_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3331811235",
+        "reason": "усиливает стрельбу с дистанции"
+      },
+      {
+        "itemId": "4139877411",
+        "reason": "больше свободы в воздухе"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1254091416",
+        "reason": "приземляет летающую цель"
+      },
+      {
+        "itemId": "3140772621",
+        "reason": "помогает против стрельбы"
+      }
+    ]
+  },
+  {
+    "name": "The Doorman",
+    "ru": "Швейцар",
+    "aliases": "Дорман Доорман",
+    "role": "Контроль, порталы",
+    "tip": "Двери дают кучу вариантов для неожиданного захода. Отель пригодится, чтобы на время убрать главную угрозу.",
+    "portrait": "assets/portraits/the_doorman.webp",
+    "skills": [
+      {
+        "name": "Call Bell",
+        "ru": "Звонок для вызова",
+        "description": "Звонок взрывается и мешает врагам нормально прицеливаться.",
+        "icon": "assets/abilities/the_doorman_1.webp"
+      },
+      {
+        "name": "Doorway",
+        "ru": "Дверной портал",
+        "description": "Создаёт две соединённые двери для героев и снарядов.",
+        "icon": "assets/abilities/the_doorman_2.webp"
+      },
+      {
+        "name": "Luggage Cart",
+        "ru": "Багажная тележка",
+        "description": "Тележка тащит врагов. Можно использовать её и для помощи союзникам.",
+        "icon": "assets/abilities/the_doorman_3.webp"
+      },
+      {
+        "name": "Hotel Guest",
+        "ru": "Постоялец отеля",
+        "description": "Отправляет врага в отель, откуда тому нужно выйти через лифт.",
+        "icon": "assets/abilities/the_doorman_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "754480263",
+        "reason": "увеличивает дальность выбранного умения"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "чаще тележка и звонок"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "3357231760",
+        "reason": "помогает заранее защититься от контроля"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "помогает пережить урон в отеле"
+      }
+    ]
+  },
+  {
+    "name": "Drifter",
+    "ru": "Скиталец",
+    "aliases": "Дрифтер",
+    "role": "Ассасин",
+    "tip": "Ищи одиночек. Дрифтер сильнее против изолированных целей, так что не влетай в целую команду.",
+    "portrait": "assets/portraits/drifter.webp",
+    "skills": [
+      {
+        "name": "Rend",
+        "ru": "Раздирание",
+        "description": "Бьёт когтями. В упор наносит дополнительный урон в ближнем бою.",
+        "icon": "assets/abilities/drifter_1.webp"
+      },
+      {
+        "name": "Stalker's Mark",
+        "ru": "Метка преследователя",
+        "description": "Метка вызывает кровотечение и позволяет повторно сблизиться.",
+        "icon": "assets/abilities/drifter_2.webp"
+      },
+      {
+        "name": "Bloodscent",
+        "ru": "Запах крови",
+        "description": "Чует одиночек и сильнее бьёт их. За гибель героя рядом получает бонус.",
+        "icon": "assets/abilities/drifter_3.webp"
+      },
+      {
+        "name": "Eternal Night",
+        "ru": "Вечная ночь",
+        "description": "Окутывает врагов тьмой: они хуже видят происходящее и оказываются изолированы.",
+        "icon": "assets/abilities/drifter_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "2481177645",
+        "reason": "особенно полезен против одиночки"
+      },
+      {
+        "itemId": "98582110",
+        "reason": "усиливает преследование вблизи"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2061878743",
+        "reason": "отключает стрельбу"
+      },
+      {
+        "itemId": "1378931225",
+        "reason": "помогает выжить в засаде"
+      }
+    ]
+  },
+  {
+    "name": "Dynamo",
+    "ru": "Динамо",
+    "aliases": "Дайнамо",
+    "role": "Саппорт, инициатор",
+    "tip": "Ульт хорош только если рядом есть кому добивать. Не жалей телепорт для спасения тиммейта.",
+    "portrait": "assets/portraits/dynamo.webp",
+    "skills": [
+      {
+        "name": "Kinetic Pulse",
+        "ru": "Кинетический импульс",
+        "description": "Волна по земле подбрасывает врагов.",
+        "icon": "assets/abilities/dynamo_1.webp"
+      },
+      {
+        "name": "Quantum Entanglement",
+        "ru": "Квантовое запутывание",
+        "description": "Короткий телепорт. На это время Динамо нельзя выбрать целью. Можно взять с собой союзников.",
+        "icon": "assets/abilities/dynamo_2.webp"
+      },
+      {
+        "name": "Rejuvenating Aurora",
+        "ru": "Восстановительное сияние",
+        "description": "Отхиливает Динамо и союзников вокруг.",
+        "icon": "assets/abilities/dynamo_3.webp"
+      },
+      {
+        "name": "Singularity",
+        "ru": "Сингулярность",
+        "description": "Чёрная дыра стягивает и удерживает врагов.",
+        "icon": "assets/abilities/dynamo_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "2566692615",
+        "reason": "усиливает лечение"
+      },
+      {
+        "itemId": "1193964439",
+        "reason": "шире зона контроля"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "3357231760",
+        "reason": "заранее защищает от контроля"
+      },
+      {
+        "itemId": "1254091416",
+        "reason": "может сбить ульт снаружи"
+      }
+    ]
+  },
+  {
+    "name": "Graves",
+    "ru": "Грейвс",
+    "aliases": "Грейвс",
+    "role": "Некромант",
+    "tip": "Заставляй врагов отвлекаться на призывных существ. Ставь могилу там, где её сложно быстро разбить.",
+    "portrait": "assets/portraits/graves.webp",
+    "skills": [
+      {
+        "name": "Jar of Dead",
+        "ru": "Банка мёртвых",
+        "description": "Банка копит смерть и выпускает самонаводящиеся головы.",
+        "icon": "assets/abilities/graves_1.webp"
+      },
+      {
+        "name": "Grasping Hands",
+        "ru": "Хватка смерти",
+        "description": "Полоса рук держит врагов и призывает гуля.",
+        "icon": "assets/abilities/graves_2.webp"
+      },
+      {
+        "name": "Essence Theft",
+        "ru": "Хищение эссенции",
+        "description": "Выстрелами крадёт у цели урон оружия и сопротивление спириту.",
+        "icon": "assets/abilities/graves_3.webp"
+      },
+      {
+        "name": "Borrowed Decree",
+        "ru": "Загробный договор",
+        "description": "Могила призывает гулей, которые идут вперёд и взрываются.",
+        "icon": "assets/abilities/graves_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "787198704",
+        "reason": "быстрее заряды банки"
+      },
+      {
+        "itemId": "2081037738",
+        "reason": "снижает спирит-защиту врага"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1009965641",
+        "reason": "помогает против призывных существ"
+      },
+      {
+        "itemId": "2163598980",
+        "reason": "смягчает урон"
+      }
+    ]
+  },
+  {
+    "name": "Grey Talon",
+    "ru": "Серый Коготь",
+    "aliases": "Грей Талон",
+    "role": "Дальний маг",
+    "tip": "Работай издалека. Ловушка прикрывает позицию, а сову лучше кинуть по уже раненой цели.",
+    "portrait": "assets/portraits/grey_talon.webp",
+    "skills": [
+      {
+        "name": "Charged Shot",
+        "ru": "Заряженный выстрел",
+        "description": "Заряженный пробивающий выстрел.",
+        "icon": "assets/abilities/grey_talon_1.webp"
+      },
+      {
+        "name": "Rain of Arrows",
+        "ru": "Дождь из стрел",
+        "description": "Подлетает и расстреливает врагов несколькими стрелами.",
+        "icon": "assets/abilities/grey_talon_2.webp"
+      },
+      {
+        "name": "Spirit Snare",
+        "ru": "Спиритическая ловушка",
+        "description": "Ловушка замедляет врага и мешает ему двигаться и применять умения.",
+        "icon": "assets/abilities/grey_talon_3.webp"
+      },
+      {
+        "name": "Guided Owl",
+        "ru": "Управляемая сова",
+        "description": "Управляемая сова взрывается и станит.",
+        "icon": "assets/abilities/grey_talon_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3776945997",
+        "reason": "даёт больше зарядов стрелы"
+      },
+      {
+        "itemId": "1998374645",
+        "reason": "усиливает попадания умениями"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1254091416",
+        "reason": "сбивает героя в полёте"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "помогает пережить стрелу и сову"
+      }
+    ]
+  },
+  {
+    "name": "Haze",
+    "ru": "Пелена",
+    "aliases": "Хейз Хэйз",
+    "role": "Засада, керри",
+    "tip": "Зайди с невидимости и найди одиночку. Кинжал даст время прицелиться. Не жми ульт, пока у врага готов контроль.",
+    "portrait": "assets/portraits/haze.webp",
+    "skills": [
+      {
+        "name": "Sleep Dagger",
+        "ru": "Усыпляющий кинжал",
+        "description": "Кинжал усыпляет цель, а последующий урон её будит.",
+        "icon": "assets/abilities/haze_1.webp"
+      },
+      {
+        "name": "Smoke Bomb",
+        "ru": "Дымовая шашка",
+        "description": "Даёт невидимость и скорость. Враги вблизи всё равно видят Хейз.",
+        "icon": "assets/abilities/haze_2.webp"
+      },
+      {
+        "name": "Fixation",
+        "ru": "Пристальный взгляд",
+        "description": "Повторные попадания по цели повышают урон от пуль.",
+        "icon": "assets/abilities/haze_3.webp"
+      },
+      {
+        "name": "Bullet Dance",
+        "ru": "Танец пуль",
+        "description": "Расстреливает врагов вокруг с идеальной точностью.",
+        "icon": "assets/abilities/haze_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "4104549924",
+        "reason": "помогает быстрее накопить Fixation"
+      },
+      {
+        "itemId": "2480592370",
+        "reason": "пули отскакивают в соседних врагов"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1378931225",
+        "reason": "иммунитет к пулям"
+      },
+      {
+        "itemId": "1254091416",
+        "reason": "прерывает Bullet Dance"
+      }
+    ]
+  },
+  {
+    "name": "Holliday",
+    "ru": "Холлидей",
+    "aliases": "Холидей",
+    "role": "Стрелок, инициатор",
+    "tip": "Чаще играй от бочек и трамплинов. Лассо особенно полезно, когда есть куда утянуть врага.",
+    "portrait": "assets/portraits/holliday.webp",
+    "skills": [
+      {
+        "name": "Powder Keg",
+        "ru": "Пороховая бочка",
+        "description": "Бочку можно взорвать выстрелом или дождаться таймера.",
+        "icon": "assets/abilities/holliday_1.webp"
+      },
+      {
+        "name": "Bounce Pad",
+        "ru": "Трамплин",
+        "description": "Трамплин подбрасывает, а приземление вызывает взрыв.",
+        "icon": "assets/abilities/holliday_2.webp"
+      },
+      {
+        "name": "Crackshot",
+        "ru": "Меткий глаз",
+        "description": "Хедшот периодически наносит бонусный урон и замедляет.",
+        "icon": "assets/abilities/holliday_3.webp"
+      },
+      {
+        "name": "Spirit Lasso",
+        "ru": "Спиритическое лассо",
+        "description": "Лассо тащит и оглушает жертву. Трамплин продлевает захват.",
+        "icon": "assets/abilities/holliday_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "2010028405",
+        "reason": "усиливает хедшоты"
+      },
+      {
+        "itemId": "3776945997",
+        "reason": "больше зарядов бочки"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1047818222",
+        "reason": "сокращает длительность дебаффов"
+      },
+      {
+        "itemId": "3357231760",
+        "reason": "заранее спасает от контроля"
+      }
+    ]
+  },
+  {
+    "name": "Infernus",
+    "ru": "Инфернус",
+    "aliases": "Инфернус",
+    "role": "Поджог",
+    "tip": "Облей врага напалмом, расстреляй до тления и не прожимай рывок без необходимости. Поддерживай горение.",
+    "portrait": "assets/portraits/infernus.webp",
+    "skills": [
+      {
+        "name": "Napalm",
+        "ru": "Напалм",
+        "description": "Поливает напалмом, наносит урон и замедляет.",
+        "icon": "assets/abilities/infernus_1.webp"
+      },
+      {
+        "name": "Flame Dash",
+        "ru": "Пламенный рывок",
+        "description": "Несётся вперёд и оставляет горящую дорожку.",
+        "icon": "assets/abilities/infernus_2.webp"
+      },
+      {
+        "name": "Afterburn",
+        "ru": "Тление",
+        "description": "Попадания разжигают тление, которое постепенно наносит урон.",
+        "icon": "assets/abilities/infernus_3.webp"
+      },
+      {
+        "name": "Concussive Combustion",
+        "ru": "Сотрясающий взрыв",
+        "description": "После задержки взрывается, оглушая ближайших врагов.",
+        "icon": "assets/abilities/infernus_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "876563814",
+        "reason": "отхил от горения"
+      },
+      {
+        "itemId": "2081037738",
+        "reason": "снижает спирит-защиту"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "3731635960",
+        "reason": "снимает тление, если его можно развеять"
+      },
+      {
+        "itemId": "2603935618",
+        "reason": "режет отхил"
+      }
+    ]
+  },
+  {
+    "name": "Ivy",
+    "ru": "Плющик",
+    "aliases": "Айви Иви",
+    "role": "Саппорт",
+    "tip": "Свяжись с союзником, который реально дерётся. Каменная форма хороша, чтобы переждать опасный прокаст.",
+    "portrait": "assets/portraits/ivy.webp",
+    "skills": [
+      {
+        "name": "Entangling Thorns",
+        "ru": "Опутывающие терния",
+        "description": "Поле с терниями наносит урон и замедляет.",
+        "icon": "assets/abilities/ivy_1.webp"
+      },
+      {
+        "name": "Kudzu Connection",
+        "ru": "Кудзу-связь",
+        "description": "Лоза связывает с союзником, делится бонусами и лечением.",
+        "icon": "assets/abilities/ivy_2.webp"
+      },
+      {
+        "name": "Stone Form",
+        "ru": "Каменный облик",
+        "description": "Становится камнем, лечится, ударом о землю оглушает.",
+        "icon": "assets/abilities/ivy_3.webp"
+      },
+      {
+        "name": "Air Drop",
+        "ru": "Поддержка с воздуха",
+        "description": "Подхватывает союзника, летит и сбрасывает с взрывом.",
+        "icon": "assets/abilities/ivy_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "1427630806",
+        "reason": "бонусы за лечение"
+      },
+      {
+        "itemId": "968099481",
+        "reason": "усиливает магические умения"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1254091416",
+        "reason": "мешает полёту"
+      },
+      {
+        "itemId": "2603935618",
+        "reason": "ограничивает лечение"
+      }
+    ]
+  },
+  {
+    "name": "Kelvin",
+    "ru": "Кельвин",
+    "aliases": "",
+    "role": "Саппорт, замедление",
+    "tip": "Лучом удобно отрезать путь к отступлению. Куполом спасай своих, только не запирай их вместе с врагами без причины.",
+    "portrait": "assets/portraits/kelvin.webp",
+    "skills": [
+      {
+        "name": "Frost Grenade",
+        "ru": "Леденящая граната",
+        "description": "Граната лечит своих, а врагам наносит урон и замедляет их.",
+        "icon": "assets/abilities/kelvin_1.webp"
+      },
+      {
+        "name": "Ice Path",
+        "ru": "Ледяная дорожка",
+        "description": "Ледяная дорожка в воздухе ускоряет союзников.",
+        "icon": "assets/abilities/kelvin_2.webp"
+      },
+      {
+        "name": "Arctic Beam",
+        "ru": "Арктический луч",
+        "description": "Ледяной луч постепенно усиливает урон и замедление.",
+        "icon": "assets/abilities/kelvin_3.webp"
+      },
+      {
+        "name": "Frozen Shelter",
+        "ru": "Ледяное укрытие",
+        "description": "Непробиваемый купол лечит своих и тормозит чужих.",
+        "icon": "assets/abilities/kelvin_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "2566692615",
+        "reason": "усиливает лечение"
+      },
+      {
+        "itemId": "2717651715",
+        "reason": "дольше действуют эффекты"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2447176615",
+        "reason": "снижает действие замедлений"
+      },
+      {
+        "itemId": "2603935618",
+        "reason": "режет отхил"
+      }
+    ]
+  },
+  {
+    "name": "Lady Geist",
+    "ru": "Леди Гайст",
+    "aliases": "Леди Гейст",
+    "role": "Маг, размен ХП",
+    "tip": "Не бойся отдавать часть здоровья за скиллы, но держи в уме дистанцию до цели для свапа.",
+    "portrait": "assets/portraits/lady_geist.webp",
+    "skills": [
+      {
+        "name": "Essence Bomb",
+        "ru": "Бомба квинтэссенции",
+        "description": "Тратит своё здоровье на взрывную бомбу.",
+        "icon": "assets/abilities/lady_geist_1.webp"
+      },
+      {
+        "name": "Life Drain",
+        "ru": "Высасывание жизни",
+        "description": "Вытягивает жизнь из врага, пока тот в зоне видимости.",
+        "icon": "assets/abilities/lady_geist_2.webp"
+      },
+      {
+        "name": "Malice",
+        "ru": "Порча",
+        "description": "Осколки за своё ХП замедляют и усиливают урон по цели.",
+        "icon": "assets/abilities/lady_geist_3.webp"
+      },
+      {
+        "name": "Soul Exchange",
+        "ru": "Обмен душами",
+        "description": "Меняется уровнем здоровья с врагом.",
+        "icon": "assets/abilities/lady_geist_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "876563814",
+        "reason": "возвращает потраченное ХП"
+      },
+      {
+        "itemId": "2121044373",
+        "reason": "добавляет урон бомбе"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2617435668",
+        "reason": "мешает прожать свап"
+      },
+      {
+        "itemId": "2603935618",
+        "reason": "сокращает восстановление"
+      }
+    ]
+  },
+  {
+    "name": "Lash",
+    "ru": "Хлыст",
+    "aliases": "Лэш Лаш",
+    "role": "Мобильный инициатор",
+    "tip": "Чем с большей высоты падаешь, тем больнее удар. Не трать все рывки до ульта.",
+    "portrait": "assets/portraits/lash.webp",
+    "skills": [
+      {
+        "name": "Ground Strike",
+        "ru": "Удар по земле",
+        "description": "Бьёт о землю. Чем больше высота падения, тем больше урон.",
+        "icon": "assets/abilities/lash_1.webp"
+      },
+      {
+        "name": "Grapple",
+        "ru": "Сцепка",
+        "description": "Цепляется к цели и летит, обновляя воздушные рывки.",
+        "icon": "assets/abilities/lash_2.webp"
+      },
+      {
+        "name": "Flog",
+        "ru": "Порка",
+        "description": "Бьёт кнутом по врагам и восстанавливает здоровье.",
+        "icon": "assets/abilities/lash_3.webp"
+      },
+      {
+        "name": "Death Slam",
+        "ru": "Смертельный бросок",
+        "description": "Хватает врагов кнутами и бросает об землю.",
+        "icon": "assets/abilities/lash_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3776945997",
+        "reason": "даёт больше зарядов крюка"
+      },
+      {
+        "itemId": "1998374645",
+        "reason": "добавляет урон сильным попаданиям"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1254091416",
+        "reason": "сбивает с высоты"
+      },
+      {
+        "itemId": "1813726886",
+        "reason": "мешает зайти в бой с воздуха"
+      }
+    ]
+  },
+  {
+    "name": "McGinnis",
+    "ru": "Макгиннис",
+    "aliases": "Макгиннис Макгинис",
+    "role": "Зона, пуш",
+    "tip": "Турели расставляй заранее и не забывай про стену. Можно отрезать врага от своей команды.",
+    "portrait": "assets/portraits/mcginnis.webp",
+    "skills": [
+      {
+        "name": "Mini Turret",
+        "ru": "Мини-турель",
+        "description": "Ставит турель, которая сама стреляет по врагам.",
+        "icon": "assets/abilities/mcginnis_1.webp"
+      },
+      {
+        "name": "Medicinal Specter",
+        "ru": "Лечебный призрак",
+        "description": "Призрак лечит союзников в зоне.",
+        "icon": "assets/abilities/mcginnis_2.webp"
+      },
+      {
+        "name": "Spectral Wall",
+        "ru": "Призрачная стена",
+        "description": "Возводит стену, разделяя поле боя и нанося урон.",
+        "icon": "assets/abilities/mcginnis_3.webp"
+      },
+      {
+        "name": "Heavy Barrage",
+        "ru": "Тяжёлый обстрел",
+        "description": "Обстреливает выбранную область ракетами.",
+        "icon": "assets/abilities/mcginnis_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "787198704",
+        "reason": "позволяет чаще ставить турели"
+      },
+      {
+        "itemId": "2108215830",
+        "reason": "помогает пушить вместе с союзниками и крипами"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1009965641",
+        "reason": "против турелей"
+      },
+      {
+        "itemId": "1254091416",
+        "reason": "может остановить обстрел"
+      }
+    ]
+  },
+  {
+    "name": "Mina",
+    "ru": "Мина",
+    "aliases": "",
+    "role": "Мобильный маг",
+    "tip": "Набирай укусы короткими заходами и оставляй вторую способность на отход.",
+    "portrait": "assets/portraits/mina.webp",
+    "skills": [
+      {
+        "name": "Rake",
+        "ru": "Загребание",
+        "description": "Взмах зонтиком больнее по раненым, лечит Мину за добитых врагов.",
+        "icon": "assets/abilities/mina_1.webp"
+      },
+      {
+        "name": "Sanguine Retreat",
+        "ru": "Багровое отступление",
+        "description": "На короткое время Мину нельзя выбрать целью. Она перемещается.",
+        "icon": "assets/abilities/mina_2.webp"
+      },
+      {
+        "name": "Love Bites",
+        "ru": "Любовные укусы",
+        "description": "Умения накапливают мощный укус, пули добавляют спирит-урон.",
+        "icon": "assets/abilities/mina_3.webp"
+      },
+      {
+        "name": "Nox Nostra",
+        "ru": "Владыка ночи",
+        "description": "Рой летучих мышей находит врагов и сайленсит.",
+        "icon": "assets/abilities/mina_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "968099481",
+        "reason": "усиливает укусы"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "чаще использует скиллы"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1813726886",
+        "reason": "ограничивает отход"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "помогает пережить резкий урон"
+      }
+    ]
+  },
+  {
+    "name": "Mirage",
+    "ru": "Мираж",
+    "aliases": "",
+    "role": "Глобальный стрелок",
+    "tip": "Копи метки и не активируй их раньше времени. Телепортом можно помочь другой линии.",
+    "portrait": "assets/portraits/mirage.webp",
+    "skills": [
+      {
+        "name": "Fire Scarabs",
+        "ru": "Огненные скарабеи",
+        "description": "Скарабеи крадут здоровье и снижают наносимый врагом урон.",
+        "icon": "assets/abilities/mirage_1.webp"
+      },
+      {
+        "name": "Dust Devil",
+        "ru": "Пылевой дьявол",
+        "description": "Вихрь подбрасывает врагов. После него легче уклоняться от пуль.",
+        "icon": "assets/abilities/mirage_2.webp"
+      },
+      {
+        "name": "Djinn's Mark",
+        "ru": "Метка джинна",
+        "description": "Выстрелы накапливают метки, активная часть способности наносит урон за них.",
+        "icon": "assets/abilities/mirage_3.webp"
+      },
+      {
+        "name": "Traveler",
+        "ru": "Путник",
+        "description": "Телепортируется к точке на карте после подготовки.",
+        "icon": "assets/abilities/mirage_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "4104549924",
+        "reason": "помогает чаще стрелять"
+      },
+      {
+        "itemId": "2081037738",
+        "reason": "усиливает урон меток после снижения резиста"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1378931225",
+        "reason": "от серии выстрелов"
+      },
+      {
+        "itemId": "3731635960",
+        "reason": "снимает дебаффы, которые можно развеять"
+      }
+    ]
+  },
+  {
+    "name": "Mo & Krill",
+    "ru": "Мо и Мелкий",
+    "aliases": "Мо Крилл Крил Мо и Крилл",
+    "role": "Танк, захват",
+    "tip": "Поднырни под врага и устрой ему Combo. Не начинай долгий захват без союзников рядом.",
+    "portrait": "assets/portraits/mo_krill.webp",
+    "skills": [
+      {
+        "name": "Scorn",
+        "ru": "Презрение",
+        "description": "Бьёт врагов рядом и лечится за нанесённый урон.",
+        "icon": "assets/abilities/mo_krill_1.webp"
+      },
+      {
+        "name": "Burrow",
+        "ru": "Зарывание",
+        "description": "Зарывается, ускоряется и получает защиту. При выходе атакует.",
+        "icon": "assets/abilities/mo_krill_2.webp"
+      },
+      {
+        "name": "Sand Blast",
+        "ru": "Песочная волна",
+        "description": "Песок перед собой обезоруживает и наносит урон.",
+        "icon": "assets/abilities/mo_krill_3.webp"
+      },
+      {
+        "name": "Combo",
+        "ru": "Комбо",
+        "description": "Удерживает одного врага, наносит урон и копит ХП за убийства.",
+        "icon": "assets/abilities/mo_krill_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "395944548",
+        "reason": "урон рядом во время захвата"
+      },
+      {
+        "itemId": "876563814",
+        "reason": "помогает выжить в толпе врагов"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2603935618",
+        "reason": "режет лечение"
+      },
+      {
+        "itemId": "1804594021",
+        "reason": "лечит союзника в захвате и помогает вытащить его"
+      }
+    ]
+  },
+  {
+    "name": "Nurse Harrow",
+    "ru": "Сестра Хэрроу",
+    "aliases": "Нёрс Харроу Нерс Харроу",
+    "role": "Медик, дебаффы",
+    "tip": "Лечи того, кто сможет продолжать бой. Пар сильно ускоряет, но помни про шок после него.",
+    "portrait": "assets/portraits/nurse_harrow.webp",
+    "skills": [
+      {
+        "name": "Leech Therapy",
+        "ru": "Гирудотерапия",
+        "description": "Пиявки постоянно наносят урон и сокращают время действия баффов цели.",
+        "icon": "assets/abilities/nurse_harrow_1.webp"
+      },
+      {
+        "name": "Wretched Vapors",
+        "ru": "Гнусные пары",
+        "description": "Эфирный пар ускоряет действия, но потом вызывает шок.",
+        "icon": "assets/abilities/nurse_harrow_2.webp"
+      },
+      {
+        "name": "Healing Needles",
+        "ru": "Лечебные иглы",
+        "description": "Стреляет лечебными шприцами. Урон и пиявки пополняют их запас.",
+        "icon": "assets/abilities/nurse_harrow_3.webp"
+      },
+      {
+        "name": "Lurking Terrors",
+        "ru": "Затаённые ужасы",
+        "description": "Раскрывает кошмары в саквояже, взгляд на них копит ужас.",
+        "icon": "assets/abilities/nurse_harrow_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "2566692615",
+        "reason": "усиливает шприцы"
+      },
+      {
+        "itemId": "1804594021",
+        "reason": "спасает союзника"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2603935618",
+        "reason": "режет лечение"
+      },
+      {
+        "itemId": "2163598980",
+        "reason": "защита от кошмаров и пиявок"
+      }
+    ]
+  },
+  {
+    "name": "Paige",
+    "ru": "Пейдж",
+    "aliases": "",
+    "role": "Саппорт, маг",
+    "tip": "Барьер кидай тому, кто стреляет или уже влетел. Ультом можно помочь даже с другой стороны карты.",
+    "portrait": "assets/portraits/paige.webp",
+    "skills": [
+      {
+        "name": "Bookwyrm",
+        "ru": "Книжный змей",
+        "description": "Книжный дракон летит вперёд и оставляет пламя.",
+        "icon": "assets/abilities/paige_1.webp"
+      },
+      {
+        "name": "Plot Armor",
+        "ru": "Сюжетная броня",
+        "description": "Даёт союзнику барьер и бонус к урону оружия.",
+        "icon": "assets/abilities/paige_2.webp"
+      },
+      {
+        "name": "Captivating Read",
+        "ru": "Пленяющее чтиво",
+        "description": "Заколдованная область взрывается и обездвиживает.",
+        "icon": "assets/abilities/paige_3.webp"
+      },
+      {
+        "name": "Rallying Charge",
+        "ru": "Единящее наступление",
+        "description": "Призрачные рыцари мчатся через город, лечат своих и бьют врагов.",
+        "icon": "assets/abilities/paige_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3261353684",
+        "reason": "чаще барьер"
+      },
+      {
+        "itemId": "1193964439",
+        "reason": "расширяет зону действия"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1047818222",
+        "reason": "уменьшает длительность контроля"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "смягчает прокаст"
+      }
+    ]
+  },
+  {
+    "name": "Paradox",
+    "ru": "Парадокс",
+    "aliases": "",
+    "role": "Пик-офф, маг",
+    "tip": "Попади третьей кнопкой, чтобы потом поймать врага на свап. Стенку ставь между собой и чужими выстрелами.",
+    "portrait": "assets/portraits/paradox.webp",
+    "skills": [
+      {
+        "name": "Pulse Grenade",
+        "ru": "Пульсирующая граната",
+        "description": "Пульсирующая граната расширяет зону и бьёт врагов.",
+        "icon": "assets/abilities/paradox_1.webp"
+      },
+      {
+        "name": "Time Wall",
+        "ru": "Стена времени",
+        "description": "Стена останавливает вражеские снаряды, усиливает союзные пули.",
+        "icon": "assets/abilities/paradox_2.webp"
+      },
+      {
+        "name": "Kinetic Carbine",
+        "ru": "Кинетический карабин",
+        "description": "Заряженный выстрел останавливает время для попавшейся цели.",
+        "icon": "assets/abilities/paradox_3.webp"
+      },
+      {
+        "name": "Paradoxical Swap",
+        "ru": "Парадоксальная перестановка",
+        "description": "Меняется местами с вражеским героем.",
+        "icon": "assets/abilities/paradox_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3294954488",
+        "reason": "усиливает оружие после скилла"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "чаще доступны свап и выстрел"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "3357231760",
+        "reason": "заранее защищает от контроля"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "пережить комбо"
+      }
+    ]
+  },
+  {
+    "name": "Pocket",
+    "ru": "Карман",
+    "aliases": "Покет Поккет",
+    "role": "Мобильный маг",
+    "tip": "Влетай, кидай плащ для отхода и прячься в чемодане под ответный урон. Ультом старайся задеть несколько врагов.",
+    "portrait": "assets/portraits/pocket.webp",
+    "skills": [
+      {
+        "name": "Barrage",
+        "ru": "Шквал",
+        "description": "Серия снарядов замедляет и усиливает дальнейший урон.",
+        "icon": "assets/abilities/pocket_1.webp"
+      },
+      {
+        "name": "Flying Cloak",
+        "ru": "Летающий плащ",
+        "description": "Плащ наносит урон. Повторное нажатие перемещает Покета к нему.",
+        "icon": "assets/abilities/pocket_2.webp"
+      },
+      {
+        "name": "Enchanter's Satchel",
+        "ru": "Чемодан заклинателя",
+        "description": "Прячется в чемодане, при выходе происходит удар по области.",
+        "icon": "assets/abilities/pocket_3.webp"
+      },
+      {
+        "name": "Affliction",
+        "ru": "Недуг",
+        "description": "Долгая отрава постепенно наносит урон, но сама по себе не убивает.",
+        "icon": "assets/abilities/pocket_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "7409189",
+        "reason": "усиливает прокаст"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "быстрее откатывается плащ"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1813726886",
+        "reason": "мешает перемещению к плащу"
+      },
+      {
+        "itemId": "3731635960",
+        "reason": "снимает дебаффы, которые можно развеять"
+      }
+    ]
+  },
+  {
+    "name": "Rat King",
+    "ru": "Крысиный король",
+    "aliases": "Рат Кинг",
+    "role": "Танк, командный",
+    "tip": "Крысы мешают врагу спокойно играть, а знамя полезнее в общей драке, чем на одинокого союзника.",
+    "portrait": "assets/portraits/rat_king.webp",
+    "skills": [
+      {
+        "name": "Scrap Grenade",
+        "ru": "Хлам-граната",
+        "description": "Бросает гранату из хлама с несколькими взрывами. Её можно отбить.",
+        "icon": "assets/abilities/rat_king_1.webp"
+      },
+      {
+        "name": "Rat Swarm",
+        "ru": "Крысиная стая",
+        "description": "Крысы грызут врага и снижают его защиту от пуль.",
+        "icon": "assets/abilities/rat_king_2.webp"
+      },
+      {
+        "name": "Royal Pestments",
+        "ru": "Крысолевская мантия",
+        "description": "Получает барьер, зависящий от максимального здоровья.",
+        "icon": "assets/abilities/rat_king_3.webp"
+      },
+      {
+        "name": "Rule, Ratannia!",
+        "ru": "Правь, Крысания!",
+        "description": "Ставит знамя: союзники быстрее, не страдают от замедления и получают меньше урона.",
+        "icon": "assets/abilities/rat_king_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3633614685",
+        "reason": "крепче барьер"
+      },
+      {
+        "itemId": "2108215830",
+        "reason": "разгоняет команду"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2163598980",
+        "reason": "против крыс"
+      },
+      {
+        "itemId": "2617435668",
+        "reason": "мешает использовать способности до знамени"
+      }
+    ]
+  },
+  {
+    "name": "Rem",
+    "ru": "Дрём",
+    "aliases": "Рем",
+    "role": "Саппорт",
+    "tip": "Держись возле активного союзника и отправляй мелких за ресурсами. Ультом ловишь врагов даже через стены.",
+    "portrait": "assets/portraits/rem.webp",
+    "skills": [
+      {
+        "name": "Pillow Toss",
+        "ru": "Бой подушками",
+        "description": "Подушка отбрасывает врага. Попадание ускоряет откат других скиллов.",
+        "icon": "assets/abilities/rem_1.webp"
+      },
+      {
+        "name": "Tag Along",
+        "ru": "Приятная компания",
+        "description": "Прыгает к союзнику и лечит его и себя.",
+        "icon": "assets/abilities/rem_2.webp"
+      },
+      {
+        "name": "Lil Helpers",
+        "ru": "Маленькие помощники",
+        "description": "Посылает помощников собирать ресурсы или помогать союзникам.",
+        "icon": "assets/abilities/rem_3.webp"
+      },
+      {
+        "name": "Naptime",
+        "ru": "Тихий час",
+        "description": "Взгляд проходит через препятствия, ограничивает движение и усыпляет цели.",
+        "icon": "assets/abilities/rem_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "2566692615",
+        "reason": "усиливает лечение"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "быстрее откатываются помощники и лечение"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2603935618",
+        "reason": "режет отхил"
+      },
+      {
+        "itemId": "1047818222",
+        "reason": "смягчает отрицательные эффекты"
+      }
+    ]
+  },
+  {
+    "name": "Seven",
+    "ru": "Семь",
+    "aliases": "Севен Сэвен",
+    "role": "Спирит, АоЕ",
+    "tip": "Электрошар хорош в тесных проходах. Ульт лучше дать с позиции, где тебя не собьют первым же станом.",
+    "portrait": "assets/portraits/seven.webp",
+    "skills": [
+      {
+        "name": "Lightning Ball",
+        "ru": "Шаровая молния",
+        "description": "Шаровая молния ползёт вперёд и наносит урон врагам рядом.",
+        "icon": "assets/abilities/seven_1.webp"
+      },
+      {
+        "name": "Static Charge",
+        "ru": "Статический заряд",
+        "description": "Заряд с задержкой станит цель и врагов вокруг.",
+        "icon": "assets/abilities/seven_2.webp"
+      },
+      {
+        "name": "Power Surge",
+        "ru": "Скачок напряжения",
+        "description": "Очереди пуль дают цепные электрические разряды.",
+        "icon": "assets/abilities/seven_3.webp"
+      },
+      {
+        "name": "Storm Cloud",
+        "ru": "Грозовое облако",
+        "description": "Гроза бьёт врагов в зоне видимости.",
+        "icon": "assets/abilities/seven_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "1102081447",
+        "reason": "удерживает врагов в шаре"
+      },
+      {
+        "itemId": "3005970438",
+        "reason": "усиливает повторные попадания спирит-уроном"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1254091416",
+        "reason": "может прервать грозу"
+      },
+      {
+        "itemId": "2163598980",
+        "reason": "защита от магического урона"
+      }
+    ]
+  },
+  {
+    "name": "Shiv",
+    "ru": "Заточка",
+    "aliases": "Шив",
+    "role": "Мили, добивание",
+    "tip": "Раскидывай ножи и копи ярость. Ульт жми, когда у врага осталось достаточно мало ХП для добивания.",
+    "portrait": "assets/portraits/shiv.webp",
+    "skills": [
+      {
+        "name": "Serrated Knives",
+        "ru": "Зазубренные ножи",
+        "description": "Кинжалы копят кровотечение и обновляют таймер.",
+        "icon": "assets/abilities/shiv_1.webp"
+      },
+      {
+        "name": "Slice and Dice",
+        "ru": "Режущий рывок",
+        "description": "Режущий рывок снижает защиту цели от спиритизма.",
+        "icon": "assets/abilities/shiv_2.webp"
+      },
+      {
+        "name": "Bloodletting",
+        "ru": "Кровопускание",
+        "description": "Часть входящего урона откладывается. Активная часть позволяет убрать часть отложенного урона.",
+        "icon": "assets/abilities/shiv_3.webp"
+      },
+      {
+        "name": "Killing Blow",
+        "ru": "Добивающий удар",
+        "description": "Рывок добивает цель с малым ХП. Убийство позволяет повторить способность.",
+        "icon": "assets/abilities/shiv_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3776945997",
+        "reason": "больше ножей"
+      },
+      {
+        "itemId": "876563814",
+        "reason": "отхил от прокаста"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2603935618",
+        "reason": "уменьшает восстановление"
+      },
+      {
+        "itemId": "1813726886",
+        "reason": "мешает рывку"
+      }
+    ]
+  },
+  {
+    "name": "Silver",
+    "ru": "Сильвер",
+    "aliases": "Сильвер",
+    "role": "Дробовик, оборотень",
+    "tip": "Сначала постреляй из дробовика и набери жажду крови. Превращение лучше оставить на момент драки.",
+    "portrait": "assets/portraits/silver.webp",
+    "skills": [
+      {
+        "name": "Slam Fire",
+        "ru": "Скоростной огонь",
+        "description": "Перезаряжает и разгоняет несколько следующих выстрелов.",
+        "icon": "assets/abilities/silver_1.webp"
+      },
+      {
+        "name": "Boot Kick",
+        "ru": "Пинок",
+        "description": "Пинок отбрасывает обоих и ставит метку. Следующий выстрел по цели добавляет спирит-урон.",
+        "icon": "assets/abilities/silver_2.webp"
+      },
+      {
+        "name": "Entangling Bola",
+        "ru": "Опутывающая бола",
+        "description": "Бола замедляет, блокирует способности для перемещения и не даёт тратить выносливость.",
+        "icon": "assets/abilities/silver_3.webp"
+      },
+      {
+        "name": "Lycan Curse",
+        "ru": "Ликантропия",
+        "description": "При полной жажде крови превращается в оборотня. Можно активировать раньше.",
+        "icon": "assets/abilities/silver_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "1342610602",
+        "reason": "мощнее дробовик вблизи"
+      },
+      {
+        "itemId": "499683006",
+        "reason": "восполняет здоровье стрельбой"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2061878743",
+        "reason": "отключает дробовик"
+      },
+      {
+        "itemId": "2603935618",
+        "reason": "уменьшает лечение в драке"
+      }
+    ]
+  },
+  {
+    "name": "Sinclair",
+    "ru": "Синклер",
+    "aliases": "",
+    "role": "Маг, трюки",
+    "tip": "Помощник пригодится и для атаки, и для отхода. Перед копированием подумай, какой чужой ульт сейчас нужен команде.",
+    "portrait": "assets/portraits/sinclair.webp",
+    "skills": [
+      {
+        "name": "Vexing Bolt",
+        "ru": "Досаждающий заряд",
+        "description": "Магический заряд усиливается в полёте. Помощник дублирует его.",
+        "icon": "assets/abilities/sinclair_1.webp"
+      },
+      {
+        "name": "Spectral Assistant",
+        "ru": "Призрачный помощник",
+        "description": "Призывает помощника, стреляет вместе с ним и может поменяться местами.",
+        "icon": "assets/abilities/sinclair_2.webp"
+      },
+      {
+        "name": "Rabbit Hex",
+        "ru": "Кроличий сглаз",
+        "description": "Превращает врагов в кроликов и ограничивает их действия.",
+        "icon": "assets/abilities/sinclair_3.webp"
+      },
+      {
+        "name": "Audience Participation",
+        "ru": "Участие аудитории",
+        "description": "Копирует ульт выбранного вражеского героя.",
+        "icon": "assets/abilities/sinclair_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "7409189",
+        "reason": "усиливает заряд"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "сокращает откат умений"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1813726886",
+        "reason": "мешает отходу"
+      },
+      {
+        "itemId": "112198670",
+        "reason": "защита от магических зарядов"
+      }
+    ]
+  },
+  {
+    "name": "Solomon",
+    "ru": "Соломон",
+    "aliases": "",
+    "role": "Тактик, контроль",
+    "tip": "Расставляй фигуры так, чтобы противнику было неудобно пройти. Коня отдавай тому, кому надо влететь.",
+    "portrait": "assets/portraits/solomon.webp",
+    "skills": [
+      {
+        "name": "Setup Bishop",
+        "ru": "Поставить слона",
+        "description": "Ставит слона, потом перемещает его. Враги на пути получают урон.",
+        "icon": "assets/abilities/solomon_1.webp"
+      },
+      {
+        "name": "Kingside Knight",
+        "ru": "Королевский конь",
+        "description": "Даёт союзнику барьер и выносливость, на себе усиливает барьер.",
+        "icon": "assets/abilities/solomon_2.webp"
+      },
+      {
+        "name": "Rook Battery",
+        "ru": "Ладейная батарея",
+        "description": "Пускает ладьи, которые обездвиживают и отражаются от стен.",
+        "icon": "assets/abilities/solomon_3.webp"
+      },
+      {
+        "name": "Develop Queen",
+        "ru": "Развить ферзя",
+        "description": "Ставит ферзя и создаёт шахматное поле. Отмеченные клетки наносят урон и оглушают, а раненых врагов можно добить матом.",
+        "icon": "assets/abilities/solomon_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "1193964439",
+        "reason": "увеличивает охват фигур"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "сокращает откат фигур"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1047818222",
+        "reason": "помогает против обездвиживания"
+      },
+      {
+        "itemId": "2163598980",
+        "reason": "помогает пережить урон фигур"
+      }
+    ]
+  },
+  {
+    "name": "Venator",
+    "ru": "Венатор",
+    "aliases": "",
+    "role": "Метки, дальний бой",
+    "tip": "Ловушки ставь в проходах, а последний кол ульта прибереги под добивание. Вблизи отталкивай дробовиком.",
+    "portrait": "assets/portraits/venator.webp",
+    "skills": [
+      {
+        "name": "Consecrating Grenade",
+        "ru": "Освящающая граната",
+        "description": "Граната поджигает врагов и уменьшает лечение.",
+        "icon": "assets/abilities/venator_1.webp"
+      },
+      {
+        "name": "Gutshot",
+        "ru": "Разрывной выстрел",
+        "description": "Дробовик отбрасывает цель. Если она ударится о стену, получит стан.",
+        "icon": "assets/abilities/venator_2.webp"
+      },
+      {
+        "name": "Hex-Lined Snap Trap",
+        "ru": "Заколдованный капкан",
+        "description": "Капкан держит цель на месте и раскрывает её.",
+        "icon": "assets/abilities/venator_3.webp"
+      },
+      {
+        "name": "Ira Domini",
+        "ru": "Гнев Божий",
+        "description": "Три усиленных выстрела арбалета, последний добивает раненых.",
+        "icon": "assets/abilities/venator_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3331811235",
+        "reason": "повышает урон на расстоянии"
+      },
+      {
+        "itemId": "4053935515",
+        "reason": "поощряет точные выстрелы"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1378931225",
+        "reason": "помогает против урона оружием"
+      },
+      {
+        "itemId": "1047818222",
+        "reason": "сокращает время в капкане"
+      }
+    ]
+  },
+  {
+    "name": "Victor",
+    "ru": "Виктор",
+    "aliases": "",
+    "role": "Танк, выжигание",
+    "tip": "Виктору приходится тратить собственное здоровье. Врубай ауру, когда врагу некуда уйти, а возрождение не трать в пустой драке.",
+    "portrait": "assets/portraits/victor.webp",
+    "skills": [
+      {
+        "name": "Pain Battery",
+        "ru": "Батарея боли",
+        "description": "Входящий урон заряжает батарею, затем она выпускает разряды.",
+        "icon": "assets/abilities/victor_1.webp"
+      },
+      {
+        "name": "Jumpstart",
+        "ru": "Прикуривание",
+        "description": "Тратит ХП ради регена и скорости.",
+        "icon": "assets/abilities/victor_2.webp"
+      },
+      {
+        "name": "Aura of Suffering",
+        "ru": "Аура страдания",
+        "description": "Аура постепенно жжёт всех рядом, включая Виктора.",
+        "icon": "assets/abilities/victor_3.webp"
+      },
+      {
+        "name": "Shocking Reanimation",
+        "ru": "Шоковая реанимация",
+        "description": "После смерти возвращается в бой с взрывом и станом.",
+        "icon": "assets/abilities/victor_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "876563814",
+        "reason": "помогает компенсировать потерю собственного здоровья"
+      },
+      {
+        "itemId": "395944548",
+        "reason": "дополнительный урон рядом"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2603935618",
+        "reason": "снижает реген и отхил"
+      },
+      {
+        "itemId": "3144988365",
+        "reason": "помогает против большого запаса ХП"
+      }
+    ]
+  },
+  {
+    "name": "Vindicta",
+    "ru": "Виндикта",
+    "aliases": "",
+    "role": "Снайпер",
+    "tip": "Сначала прикуй врага колом, потом занимай удобную высоту. Ультом лучше ловить раненых, а не танков с полным ХП.",
+    "portrait": "assets/portraits/vindicta.webp",
+    "skills": [
+      {
+        "name": "Stake",
+        "ru": "Кол",
+        "description": "Приковывает врагов к месту падения кола.",
+        "icon": "assets/abilities/vindicta_1.webp"
+      },
+      {
+        "name": "Flight",
+        "ru": "Полёт",
+        "description": "Полёт даёт дополнительный спирит-урон от оружия и увеличивает дальность предметов.",
+        "icon": "assets/abilities/vindicta_2.webp"
+      },
+      {
+        "name": "Crow Familiar",
+        "ru": "Ворон-фамильяр",
+        "description": "Ворон вызывает кровотечение и снижает пулевую защиту.",
+        "icon": "assets/abilities/vindicta_3.webp"
+      },
+      {
+        "name": "Assassinate",
+        "ru": "Контрольный выстрел",
+        "description": "Заряженный снайперский выстрел особенно силён против раненых.",
+        "icon": "assets/abilities/vindicta_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "2152872419",
+        "reason": "усиливает стрельбу на дистанции"
+      },
+      {
+        "itemId": "4139877411",
+        "reason": "проще менять позицию"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1254091416",
+        "reason": "сбивает героя в полёте"
+      },
+      {
+        "itemId": "3140772621",
+        "reason": "против пулевого урона"
+      }
+    ]
+  },
+  {
+    "name": "Violet",
+    "ru": "Виолетта",
+    "aliases": "Вайолет",
+    "role": "Маг, саппорт",
+    "tip": "Играй от чернил и держи цель в поле зрения, пока рисуешь набросок. Стеной из туши можно отрезать целую команду.",
+    "portrait": "assets/portraits/violet.webp",
+    "skills": [
+      {
+        "name": "Living Ink",
+        "ru": "Живая тушь",
+        "description": "Управляет усиленными пулями, попадания ускоряют откат. Вместо этого можно нарисовать стену.",
+        "icon": "assets/abilities/violet_1.webp"
+      },
+      {
+        "name": "Flow State",
+        "ru": "В потоке",
+        "description": "Кисть оставляет след, ускоряющий скольжение своих и замедляющий чужих.",
+        "icon": "assets/abilities/violet_2.webp"
+      },
+      {
+        "name": "Still Life",
+        "ru": "Портрет с натуры",
+        "description": "Рисует выбранного героя, пока видит его. Готовый набросок оглушает цель.",
+        "icon": "assets/abilities/violet_3.webp"
+      },
+      {
+        "name": "Abstract Landscape",
+        "ru": "Абстрактный пейзаж",
+        "description": "Кольцевая завеса блокирует обзор и усиливает спиритизм союзников.",
+        "icon": "assets/abilities/violet_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "1193964439",
+        "reason": "расширяет зону контроля"
+      },
+      {
+        "itemId": "3261353684",
+        "reason": "позволяет чаще рисовать набросок"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2163598980",
+        "reason": "смягчает урон чернил"
+      },
+      {
+        "itemId": "1047818222",
+        "reason": "помогает против контроля"
+      }
+    ]
+  },
+  {
+    "name": "Viscous",
+    "ru": "Вязкус",
+    "aliases": "Вискус",
+    "role": "Саппорт, танк",
+    "tip": "Кубом спасай своих, кулаком подкидывай врагов, шаром врывайся в драку. Не забывай выходить из шара рядом с тиммейтами.",
+    "portrait": "assets/portraits/viscous.webp",
+    "skills": [
+      {
+        "name": "Splatter",
+        "ru": "Брызги",
+        "description": "Бросает слизь, лужи замедляют врагов.",
+        "icon": "assets/abilities/viscous_1.webp"
+      },
+      {
+        "name": "The Cube",
+        "ru": "Куб",
+        "description": "Целебный куб защищает от урона. Можно спрятать в него союзника.",
+        "icon": "assets/abilities/viscous_2.webp"
+      },
+      {
+        "name": "Puddle Punch",
+        "ru": "Удар из лужи",
+        "description": "Кулак выталкивает и замедляет цели. Его можно парировать.",
+        "icon": "assets/abilities/viscous_3.webp"
+      },
+      {
+        "name": "Goo Ball",
+        "ru": "Шар из слизи",
+        "description": "Превращается в шар, отскакивает и станит.",
+        "icon": "assets/abilities/viscous_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "1193964439",
+        "reason": "увеличивает радиус умений"
+      },
+      {
+        "itemId": "2566692615",
+        "reason": "усиливает восстановление"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "4204808176",
+        "reason": "против парируемого кулака"
+      },
+      {
+        "itemId": "2163598980",
+        "reason": "против слизи и шара"
+      }
+    ]
+  },
+  {
+    "name": "Vyper",
+    "ru": "Гадюка",
+    "aliases": "Вайпер Випер",
+    "role": "Мобильный стрелок",
+    "tip": "Меняй позицию скольжением и не стой на месте. Яд лучше кидать в цель, у которой уже мало ХП.",
+    "portrait": "assets/portraits/vyper.webp",
+    "skills": [
+      {
+        "name": "Screwjab Dagger",
+        "ru": "Вертящийся кинжал",
+        "description": "Повторные кинжалы накапливают урон и замедление.",
+        "icon": "assets/abilities/vyper_1.webp"
+      },
+      {
+        "name": "Lethal Venom",
+        "ru": "Смертельный яд",
+        "description": "Яд с задержкой бьёт сильнее по раненым врагам.",
+        "icon": "assets/abilities/vyper_2.webp"
+      },
+      {
+        "name": "Slither",
+        "ru": "Ползание",
+        "description": "Дольше скользит и даже может ехать вверх по склону.",
+        "icon": "assets/abilities/vyper_3.webp"
+      },
+      {
+        "name": "Petrifying Bola",
+        "ru": "Бола окаменения",
+        "description": "Бола замедляет, а при прямом попадании обращает цель в камень.",
+        "icon": "assets/abilities/vyper_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "3403085434",
+        "reason": "помогает двигаться при стрельбе"
+      },
+      {
+        "itemId": "4104549924",
+        "reason": "повышает скорострельность"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1378931225",
+        "reason": "защищает от стрельбы"
+      },
+      {
+        "itemId": "2061878743",
+        "reason": "лишает оружия"
+      }
+    ]
+  },
+  {
+    "name": "Warden",
+    "ru": "Дозорный",
+    "aliases": "Варден Уорден",
+    "role": "Танк, преследование",
+    "tip": "Заставь цель бежать от проклятия, потом догони её. Ульт готовь до входа, чтобы не потерять время.",
+    "portrait": "assets/portraits/warden.webp",
+    "skills": [
+      {
+        "name": "Alchemical Flask",
+        "ru": "Алхимическая колба",
+        "description": "Колба замедляет и снижает урон оружия цели.",
+        "icon": "assets/abilities/warden_1.webp"
+      },
+      {
+        "name": "Willpower",
+        "ru": "Сила воли",
+        "description": "Даёт барьер и скорость.",
+        "icon": "assets/abilities/warden_2.webp"
+      },
+      {
+        "name": "Binding Word",
+        "ru": "Сковывающее слово",
+        "description": "Проклятие обездвиживает тех, кто не успел выйти за пределы радиуса.",
+        "icon": "assets/abilities/warden_3.webp"
+      },
+      {
+        "name": "Last Stand",
+        "ru": "Последний бой",
+        "description": "Выпускает волны, наносящие урон и возвращающие здоровье.",
+        "icon": "assets/abilities/warden_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "395944548",
+        "reason": "дополнительный урон вблизи"
+      },
+      {
+        "itemId": "2447176615",
+        "reason": "удобнее догонять"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1813726886",
+        "reason": "мешает преследованию"
+      },
+      {
+        "itemId": "2603935618",
+        "reason": "режет отхил ульта"
+      }
+    ]
+  },
+  {
+    "name": "Wraith",
+    "ru": "Тень",
+    "aliases": "Рейф Рэйф",
+    "role": "Стрелок, дуэль",
+    "tip": "Поймай одиночку телекинезом, разгони скорострельность, потом добивай картами. Телепорт оставь для отхода.",
+    "portrait": "assets/portraits/wraith.webp",
+    "skills": [
+      {
+        "name": "Card Trick",
+        "ru": "Карточный трюк",
+        "description": "Копит карты стрельбой: масти дают разные эффекты.",
+        "icon": "assets/abilities/wraith_1.webp"
+      },
+      {
+        "name": "Project Mind",
+        "ru": "Проекция разума",
+        "description": "Телепорт в указанное место.",
+        "icon": "assets/abilities/wraith_2.webp"
+      },
+      {
+        "name": "Full Auto",
+        "ru": "Сверхбыстрая стрельба",
+        "description": "Временно ускоряет стрельбу и добавляет спирит-урон.",
+        "icon": "assets/abilities/wraith_3.webp"
+      },
+      {
+        "name": "Telekinesis",
+        "ru": "Телекинез",
+        "description": "Поднимает врага и бросает в выбранную точку.",
+        "icon": "assets/abilities/wraith_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "4104549924",
+        "reason": "повышает скорострельность"
+      },
+      {
+        "itemId": "811521119",
+        "reason": "добавляет цепной разряд к выстрелам"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "1378931225",
+        "reason": "защищает от пулевого урона Full Auto"
+      },
+      {
+        "itemId": "2061878743",
+        "reason": "выключает оружие"
+      }
+    ]
+  },
+  {
+    "name": "Yamato",
+    "ru": "Ямато",
+    "aliases": "",
+    "role": "Маг-ассасин",
+    "tip": "Заряжай разрез до максимума, когда позволяет ситуация. Если враг отвечает контролем, готовь превращение заранее.",
+    "portrait": "assets/portraits/yamato.webp",
+    "skills": [
+      {
+        "name": "Power Slash",
+        "ru": "Мощное рассечение",
+        "description": "Чем дольше заряжается удар мечом, тем выше урон.",
+        "icon": "assets/abilities/yamato_1.webp"
+      },
+      {
+        "name": "Flying Slash",
+        "ru": "Рассечение в полёте",
+        "description": "Тянется к врагу крюком и замедляет его.",
+        "icon": "assets/abilities/yamato_2.webp"
+      },
+      {
+        "name": "Crimson Slash",
+        "ru": "Багровое рассечение",
+        "description": "Рассекает врагов, снижает скорострельность и лечится.",
+        "icon": "assets/abilities/yamato_3.webp"
+      },
+      {
+        "name": "Shadow Transformation",
+        "ru": "Превращение в тень",
+        "description": "Трансформация обновляет умения и даёт защиту от негативных эффектов.",
+        "icon": "assets/abilities/yamato_4.webp"
+      }
+    ],
+    "build": [
+      {
+        "itemId": "1998374645",
+        "reason": "усиливает заряд Power Slash"
+      },
+      {
+        "itemId": "876563814",
+        "reason": "помогает восстановить здоровье"
+      }
+    ],
+    "counter": [
+      {
+        "itemId": "2603935618",
+        "reason": "режет отхил"
+      },
+      {
+        "itemId": "1813726886",
+        "reason": "мешает сближению до ульта"
+      }
+    ]
+  }
+]
