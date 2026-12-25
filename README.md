@@ -18,7 +18,7 @@ py -m venv .venv
 .\.venv\Scripts\python.exe main.py --web
 ```
 
-Откроется http://localhost:8550.
+Откроется http://localhost:8550. При нажатии «Выход» или закрытии окна в проекте сохранится `report.txt`. Избранное хранится в `favorites.json`.
 
 ## Интерфейс
 
