@@ -1,11 +1,10 @@
-"""Данные приложения и простые классы для работы с ними."""
+
 from abc import ABC, abstractmethod
 import json
 from pathlib import Path
 
 
 class AbstractEntity(ABC):
-    """Общий абстрактный класс. У каждой сущности есть название."""
 
     @property
     @abstractmethod
@@ -14,7 +13,6 @@ class AbstractEntity(ABC):
 
 
 class PairMap(AbstractEntity):
-    """Вместо dict хранит список пар (ключ, значение)."""
 
     def __init__(self, pairs=()):
         self.pairs = pairs
@@ -70,7 +68,6 @@ class PairMap(AbstractEntity):
 
 
 class Entity(AbstractEntity):
-    """Общие свойства и специальные методы героев, умений и предметов."""
 
     def __init__(self, data):
         self.data = data
@@ -171,7 +168,6 @@ class Item(Entity):
 
 
 class Catalog(Entity):
-    """Загрузка файлов и поиск. Хранит объекты в обычных списках."""
 
     def __init__(self, assets_dir):
         super().__init__(PairMap((('name', 'Каталог'),)))

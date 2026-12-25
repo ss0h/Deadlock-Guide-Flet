@@ -1,4 +1,3 @@
-"""Deadlock Guide: отдельная версия на Python и Flet."""
 import atexit
 import getpass
 import sys
@@ -19,7 +18,6 @@ RED = '#E6A19A'
 SOUL = '#A4EFDA'
 
 
-# Три собственных компонента наследуются от стандартных Flet-контролов.
 class SearchField(ft.TextField):
     def __init__(self, value, on_change):
         super().__init__(value=value, on_change=on_change)
@@ -130,7 +128,6 @@ class GuideApp:
             border=ft.border.only(bottom=ft.BorderSide(1, LINE)))
 
     def render(self, body, scene):
-        # Вся страница собирается из шапки и содержимого с игровым фоном.
         self.body = ft.Container(content=body, width=self.content_width(),
                                  padding=ft.padding.symmetric(horizontal=18, vertical=20))
         frame = ft.Container(
@@ -288,7 +285,6 @@ class GuideApp:
         if not rows:
             self.results.controls = [self.text('Ничего не найдено. Попробуй другое имя.', 16, MUTED)]
         elif self.content_width() >= 760:
-            # На широком экране помещаются по два элемента в ряд.
             self.results.controls = [ft.Row(rows[i:i + 2], spacing=18,
                                              vertical_alignment=ft.CrossAxisAlignment.START)
                                      for i in range(0, len(rows), 2)]
